@@ -1,4 +1,3 @@
-# profil .xml file
 fsuae-launcher use .xml file to define profil. Profil are use to give some info about the .fs-uae you want to use. those file need to be in the `fsuaeLauncherData/profil` directory. Unless the config.xml, those file don't need a specific name: every .xml you put here will be load as a profil config file
 ## .xml element:
 every path begin at `fsuaeLauncherData/profil/`
