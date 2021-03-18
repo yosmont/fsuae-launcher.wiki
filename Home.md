@@ -1,5 +1,5 @@
-## Welcome to the fsuae-launcher wiki!
-# How to config:
+### Welcome to the fsuae-launcher wiki!
+## How to config:
 the main launcher config file is the config.xml, this file need to be in the `fsuaeLauncherData/` directory\
 everything about the config.xml file: 
 
