@@ -1,4 +1,3 @@
-# config.xml
 the main launcher config file is the config.xml, this file need to be in the `fsuaeLauncherData/` directory
 ## config.xml element:
 ### BGM:
